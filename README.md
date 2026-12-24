@@ -170,9 +170,9 @@ $$
 \eta_{\rm opt}=\frac{\eta_{\rm overall}}{0.90}.
 $$
 
-下表按 Wang 等公开的功率汇总计算。总效率直接取 $Q_{\rm abs}/Q_{\rm all}$，瞬时光学效率直接取 $(Q_{\rm abs}+Q_{\rm refl})/Q_{\rm all}$。公布的吸收与反射功率之比可能略偏离名义吸收率，因此按 0.90 反推时会出现小幅差异。
+下表按 Wang 等公开的功率汇总计算。总效率直接取 $Q_{\rm abs}/Q_{\rm all}$，瞬时光学效率直接取 $(Q_{\rm abs}+Q_{\rm refl})/Q_{\rm all}$。
 
-The values below are calculated from the published power summaries. Overall efficiency is calculated directly as $Q_{\rm abs}/Q_{\rm all}$, and instantaneous optical efficiency as $(Q_{\rm abs}+Q_{\rm refl})/Q_{\rm all}$. Dividing overall efficiency by 0.90 can give slightly different values because the reported absorbed fraction can differ slightly from the nominal absorptivity.
+The values below are calculated from the published power summaries. Overall efficiency is calculated directly as $Q_{\rm abs}/Q_{\rm all}$, and instantaneous optical efficiency as $(Q_{\rm abs}+Q_{\rm refl})/Q_{\rm all}$.
 
 | 工况 / Case | 模型 / Model | 总效率 / Overall efficiency | 瞬时光学效率 / Instantaneous optical efficiency |
 | --- | --- | ---: | ---: |
@@ -180,7 +180,5 @@ The values below are calculated from the published power summaries. Overall effi
 | C2.1 | Tracer | 62.4947% | 69.4364% |
 | C2.2 | SolTrace | 43.5977% | 48.4425% |
 | C2.2 | Tracer | 43.5543% | 48.3936% |
-
-SolTrace C2.1 的原始功率分项合计为 52,199 kW，理论入射功率为 52,200 kW。换算保留作者公布的数值。CSV 对照表保留有符号的百分点差（pp），即 BMCRT 效率百分数减去参考模型效率百分数。论文表格使用 BMCRT 与 SolTrace 差值的绝对值，再保留两位小数。
-
-The SolTrace C2.1 power components sum to 52,199 kW, with a published theoretical input of 52,200 kW. The calculations use the published values. The comparison CSV reports signed differences in percentage points (pp), calculated as BMCRT efficiency in percent minus the corresponding reference efficiency in percent. The manuscript reports the absolute difference between BMCRT and SolTrace, rounded to two decimal places.
+CSV 对照表保留有符号的百分点差（pp），即 BMCRT 效率百分数减去参考模型效率百分数。论文表格使用 BMCRT 与 SolTrace 差值的绝对值，再保留两位小数。
+The comparison CSV reports signed differences in percentage points (pp), calculated as BMCRT efficiency in percent minus the corresponding reference efficiency in percent. The manuscript reports the absolute difference between BMCRT and SolTrace, rounded to two decimal places.
