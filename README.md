@@ -180,5 +180,8 @@ The values below are calculated from the published power summaries. Overall effi
 | C2.1 | Tracer | 62.4947% | 69.4364% |
 | C2.2 | SolTrace | 43.5977% | 48.4425% |
 | C2.2 | Tracer | 43.5543% | 48.3936% |
+
+
 CSV 对照表保留有符号的百分点差（pp），即 BMCRT 效率百分数减去参考模型效率百分数。论文表格使用 BMCRT 与 SolTrace 差值的绝对值，再保留两位小数。
+
 The comparison CSV reports signed differences in percentage points (pp), calculated as BMCRT efficiency in percent minus the corresponding reference efficiency in percent. The manuscript reports the absolute difference between BMCRT and SolTrace, rounded to two decimal places.
