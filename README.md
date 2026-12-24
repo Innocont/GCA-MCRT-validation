@@ -1,4 +1,27 @@
-# Wang 等（2020）Round C 光学验证 / Round C optical verification
+# GCA-MCRT Model Validation Data 
+
+## English documentation
+
+This benchmark package compares GPU BMCRT with the published Tracer and SolTrace results for cases C2.1 and C2.2. Both cases use the same 522-mirror field and Buie sunshape. Solar elevation and north-clockwise azimuth are 78° and 180° for C2.1, and 22° and 76° for C2.2.
+
+| Path | Contents |
+| --- | --- |
+| `case_details/Parameter_list.xlsx` | Published inputs and settings for the GPU BMCRT runs |
+| `case_details/Round3_layout.csv` | Author-supplied mirror centers and focal lengths in metres, in original row order |
+| `results/tracer/summary.csv` | Original Tracer Round C power summary |
+| `results/soltrace/summary.csv` | Original SolTrace Round C power summary |
+| `results/bmcrt/summary.csv` | GPU BMCRT field-wide power terms, including receiver incident power `Qinc (kW)` |
+| `results/bmcrt/C2.1_heliostats.csv` and `C2.2_heliostats.csv` | 522 records per case, with per-mirror efficiencies and powers in kW, including each mirror's contribution to receiver incident power `Qinc` |
+| `comparison/Optical_efficiency_comparison.csv` | Four efficiencies for each model and case, and BMCRT differences in percentage points |
+| `comparison/calculate_efficiencies.py` | Standard-library Python script that regenerates the comparison CSV |
+
+Run `python comparison/calculate_efficiencies.py` from the package folder to reproduce the comparison. The script selects C2.1 and C2.2 from the original summaries, which also contain C1.1 and C1.2 and retain the published `Effective rays` field.
+
+### Source and citation
+
+Wang, Y., Potter, D., Asselineau, C.-A., Corsi, C., Wagner, M., Caliot, C., Piaud, B., Blanco, M., Kim, J.-S., and Pye, J. (2020). Verification of optical modelling of sunshape and surface slope error for concentrating solar power systems. *Solar Energy*, 195, 461–474. https://doi.org/10.1016/j.solener.2019.11.035
+
+The [Wang et al. optics-verification repository](https://github.com/anustg/optics-verification) provides the original [heliostat layout and focal lengths](https://github.com/anustg/optics-verification/blob/master/case_details/Round3_layout.csv), [Tracer power summary](https://github.com/anustg/optics-verification/blob/master/results/data/C/tracer/summary.csv), and [SolTrace power summary](https://github.com/anustg/optics-verification/blob/master/results/data/C/soltrace/summary.csv).
 
 ## 中文说明
 
@@ -25,28 +48,7 @@ python comparison/calculate_efficiencies.py
 原始数据来自 Wang 等（2020）的 [optics-verification 仓库](https://github.com/anustg/optics-verification)。可直接查看 [镜场坐标与逐镜焦距](https://github.com/anustg/optics-verification/blob/master/case_details/Round3_layout.csv)、[Tracer 原始功率](https://github.com/anustg/optics-verification/blob/master/results/data/C/tracer/summary.csv) 和 [SolTrace 原始功率](https://github.com/anustg/optics-verification/blob/master/results/data/C/soltrace/summary.csv)。正式文献引用见英文说明。
 
 
-## English documentation
 
-This benchmark package compares GPU BMCRT with the published Tracer and SolTrace results for cases C2.1 and C2.2. Both cases use the same 522-mirror field and Buie sunshape. Solar elevation and north-clockwise azimuth are 78° and 180° for C2.1, and 22° and 76° for C2.2.
-
-| Path | Contents |
-| --- | --- |
-| `case_details/Parameter_list.xlsx` | Published inputs and settings for the GPU BMCRT runs |
-| `case_details/Round3_layout.csv` | Author-supplied mirror centers and focal lengths in metres, in original row order |
-| `results/tracer/summary.csv` | Original Tracer Round C power summary |
-| `results/soltrace/summary.csv` | Original SolTrace Round C power summary |
-| `results/bmcrt/summary.csv` | GPU BMCRT field-wide power terms, including receiver incident power `Qinc (kW)` |
-| `results/bmcrt/C2.1_heliostats.csv` and `C2.2_heliostats.csv` | 522 records per case, with per-mirror efficiencies and powers in kW, including each mirror's contribution to receiver incident power `Qinc` |
-| `comparison/Optical_efficiency_comparison.csv` | Four efficiencies for each model and case, and BMCRT differences in percentage points |
-| `comparison/calculate_efficiencies.py` | Standard-library Python script that regenerates the comparison CSV |
-
-Run `python comparison/calculate_efficiencies.py` from the package folder to reproduce the comparison. The script selects C2.1 and C2.2 from the original summaries, which also contain C1.1 and C1.2 and retain the published `Effective rays` field.
-
-### Source and citation
-
-Wang, Y., Potter, D., Asselineau, C.-A., Corsi, C., Wagner, M., Caliot, C., Piaud, B., Blanco, M., Kim, J.-S., and Pye, J. (2020). Verification of optical modelling of sunshape and surface slope error for concentrating solar power systems. *Solar Energy*, 195, 461–474. https://doi.org/10.1016/j.solener.2019.11.035
-
-The [Wang et al. optics-verification repository](https://github.com/anustg/optics-verification) provides the original [heliostat layout and focal lengths](https://github.com/anustg/optics-verification/blob/master/case_details/Round3_layout.csv), [Tracer power summary](https://github.com/anustg/optics-verification/blob/master/results/data/C/tracer/summary.csv), and [SolTrace power summary](https://github.com/anustg/optics-verification/blob/master/results/data/C/soltrace/summary.csv).
 
 
 ## 双语公式换算 / Bilingual efficiency calculations
