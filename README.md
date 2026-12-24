@@ -2,7 +2,17 @@
 
 ## English documentation
 
-This benchmark package compares GPU BMCRT with the published Tracer and SolTrace results for cases C2.1 and C2.2. Both cases use the same 522-mirror field and Buie sunshape. Solar elevation and north-clockwise azimuth are 78° and 180° for C2.1, and 22° and 76° for C2.2.
+The GCA-MCRT framework is built upon a GPU-accelerated
+bidirectional Monte Carlo ray tracing (BMCRT) model,
+which serves as its underlying optical computation module.
+To validate the optical accuracy of this module,
+this benchmark package compares GPU BMCRT with the
+published Tracer and SolTrace results for cases C2.1 and C2.2.
+
+Both cases use the same 522-mirror field and Buie sunshape.
+Solar elevation and north-clockwise azimuth are 78° and 180°
+for C2.1, and 22° and 76° for C2.2, respectively.
+
 
 | Path | Contents |
 | --- | --- |
@@ -35,9 +45,18 @@ If requested by the rights holders, the corresponding
 files will be removed and replaced with links to the
 original data sources.
 
+
 ## 中文说明
 
-本数据包对比 C2.1 和 C2.2 工况下的 GPU BMCRT、Tracer 和 SolTrace 结果。两个工况使用同一套 522 面定日镜及 Buie 太阳形状。C2.1 的太阳高度角和方位角分别为 78° 和 180°，C2.2 分别为 22° 和 76°。方位角从正北顺时针计量。
+GCA-MCRT 框架基于 GPU 加速双向蒙特卡洛光线追踪
+（bidirectional Monte Carlo ray tracing, BMCRT）模型构建，
+该模型作为框架的底层光学计算模块。
+为验证该模块的光学计算准确性，本数据包对比 C2.1 和 C2.2
+工况下的 GPU BMCRT、Tracer 和 SolTrace 结果。
+
+两个工况使用同一套 522 面定日镜及 Buie 太阳形状。
+C2.1 的太阳高度角和方位角分别为 78° 和 180°，
+C2.2 分别为 22° 和 76°。方位角从正北顺时针计量。
 
 | 文件 | 内容 |
 | --- | --- |
