@@ -23,6 +23,18 @@ Wang, Y., Potter, D., Asselineau, C.-A., Corsi, C., Wagner, M., Caliot, C., Piau
 
 The [Wang et al. optics-verification repository](https://github.com/anustg/optics-verification) provides the original [heliostat layout and focal lengths](https://github.com/anustg/optics-verification/blob/master/case_details/Round3_layout.csv), [Tracer power summary](https://github.com/anustg/optics-verification/blob/master/results/data/C/tracer/summary.csv), and [SolTrace power summary](https://github.com/anustg/optics-verification/blob/master/results/data/C/soltrace/summary.csv).
 
+### Third-party data
+
+The original heliostat layout and the Tracer and SolTrace
+power summaries are included solely to facilitate model
+validation, comparison, and reproducibility. All rights
+to these third-party data remain with their respective
+rights holders.
+
+If requested by the rights holders, the corresponding
+files will be removed and replaced with links to the
+original data sources.
+
 ## 中文说明
 
 本数据包对比 C2.1 和 C2.2 工况下的 GPU BMCRT、Tracer 和 SolTrace 结果。两个工况使用同一套 522 面定日镜及 Buie 太阳形状。C2.1 的太阳高度角和方位角分别为 78° 和 180°，C2.2 分别为 22° 和 76°。方位角从正北顺时针计量。
@@ -46,6 +58,15 @@ python comparison/calculate_efficiencies.py
 脚本从原始汇总表选取 C2.1 和 C2.2。作者的原始文件也包含 C1.1 和 C1.2，并保留原有的 `Effective rays` 字段。
 
 原始数据来自 Wang 等（2020）的 [optics-verification 仓库](https://github.com/anustg/optics-verification)。可直接查看 [镜场坐标与逐镜焦距](https://github.com/anustg/optics-verification/blob/master/case_details/Round3_layout.csv)、[Tracer 原始功率](https://github.com/anustg/optics-verification/blob/master/results/data/C/tracer/summary.csv) 和 [SolTrace 原始功率](https://github.com/anustg/optics-verification/blob/master/results/data/C/soltrace/summary.csv)。正式文献引用见英文说明。
+
+### 第三方数据声明
+
+原始定日镜场布局及 Tracer 和 SolTrace 功率汇总数据
+仅为方便模型验证、结果对比及研究复现而收录。
+上述第三方数据的相关权利仍归各自权利人所有。
+
+如相关权利人要求移除这些文件，本仓库将删除相应文件，
+并以原始数据来源链接替代。
 
 
 
